@@ -63,7 +63,6 @@ header {
   margin-bottom: 12px;
   border-radius: 10px;
   border: 1px solid #27272a;
-  border: none;
 }
 
 nav a {
@@ -89,7 +88,6 @@ nav a:hover {
   color: #a1a1aa;
   font-size: 1.6rem;
   font-weight: 700;
-  margin-top: 8px;
 }
 
 .title-blog h1 {
@@ -155,6 +153,7 @@ figcaption {
   font-size: 0.85rem;
   margin-top: 6px;
   font-style: italic;
+  border: 50px;
 }
 
 /* Listas estilizadas*/
@@ -204,4 +203,112 @@ tbody td {
   color: #ebebeb;
 }
 
-/* INFORMAÇÕES SOBRE O BLOG */
+/* ==========================================
+   BARRA LATERAL (SIDEBAR)
+   ========================================== */
+
+/* Caixa principal da barra lateral */
+.sidebar {
+  background-color: #18181b;
+  padding: 1.8rem;
+  border-radius: 8px;
+  border-left: 4px solid #c8ff00;
+}
+
+/* Títulos "Sobre o Blog" e "Categorias" */
+
+.sidebar-titulo {
+  color: #c8ff00;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.sidebar-texto {
+  color: #ebebeb;
+  margin-bottom: 16px;
+}
+
+.sidebar-lista {
+  list-style: none;
+  margin-left: 0;
+}
+
+.sidebar-link {
+  display: inline-block;
+  padding: 4px 0;
+}
+
+/*==========================================
+   FORMULÁRIOS E SELETOR DE ID
+   ========================================== */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin-top: 10px;
+}
+
+label {
+  font-weight: 600;
+  color: #ebebeb;
+}
+
+/* Seletor de ID exigido no desafio */
+
+#email,
+input,
+textarea {
+  width: 100%;
+  padding: 5px;
+  background-color: #101010;
+  border: 1px solid #27272a;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #c8ff00;
+  color: #101010;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ==========================================
+   RODAPÉ (FOOTER)
+   ========================================== */
+footer {
+  background-color: #18181b;
+  padding: 24px;
+  margin-top: 30px;
+  border-radius: 10px;
+  border: 1px solid #27272a;
+}
+
+.contato-blog,
+.footer-login {
+  margin-bottom: 20px;
+}
+
+.term-blog {
+  border-top: 1px solid #27272a;
+  padding-top: 16px;
+  text-align: center;
+  color: #a1a1aa;
+  font-size: 0.9rem;
+}
+
+.contato-blog ul {
+  list-style: none;
+  padding: 2px;
+}
