@@ -65,6 +65,12 @@ header {
   border: 1px solid #27272a;
 }
 
+.cabeçalho-principal {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
 nav a {
   background-color: #27272a;
   color: #ffffff;
